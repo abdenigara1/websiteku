@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Produk - INNOVATE</title>
+    <title>Produk - KAIRAVPARAMA</title>
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -14,7 +14,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-    <!-- Custom CSS -->
     <style>
         body {
             font-family: 'Inter', sans-serif;
@@ -92,7 +91,9 @@
 
 
                 <!-- PRODUK 1 -->
-                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group">
+                <a href="https://wa.me/6281234567890?text={{ urlencode('Halo, saya tertarik dengan produk Komputer Desktop. Harga Rp5.500.000. Apakah produk ini masih tersedia?') }}"
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group cursor-pointer">
 
                     <div class="overflow-hidden">
                         <img
@@ -114,13 +115,18 @@
                         <p class="text-xl font-bold text-green-700 mt-4">
                             Rp5.500.000
                         </p>
-                    </div>
 
-                </div>
+                        <p class="text-sm font-semibold text-green-600 mt-3">
+                            Pesan Sekarang →
+                        </p>
+                    </div>
+                </a>
 
 
                 <!-- PRODUK 2 -->
-                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group">
+                <a href="https://wa.me/6281234567890?text={{ urlencode('Halo, saya tertarik dengan produk PC Gaming. Harga Rp8.500.000. Apakah produk ini masih tersedia?') }}"
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group cursor-pointer">
 
                     <div class="overflow-hidden">
                         <img
@@ -142,13 +148,18 @@
                         <p class="text-xl font-bold text-green-700 mt-4">
                             Rp8.500.000
                         </p>
-                    </div>
 
-                </div>
+                        <p class="text-sm font-semibold text-green-600 mt-3">
+                            Pesan Sekarang →
+                        </p>
+                    </div>
+                </a>
 
 
                 <!-- PRODUK 3 -->
-                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group">
+                <a href="https://wa.me/6281234567890?text={{ urlencode('Halo, saya tertarik dengan produk Kamera CCTV. Harga Rp450.000. Apakah produk ini masih tersedia?') }}"
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group cursor-pointer">
 
                     <div class="overflow-hidden">
                         <img
@@ -170,13 +181,18 @@
                         <p class="text-xl font-bold text-green-700 mt-4">
                             Rp450.000
                         </p>
-                    </div>
 
-                </div>
+                        <p class="text-sm font-semibold text-green-600 mt-3">
+                            Pesan Sekarang →
+                        </p>
+                    </div>
+                </a>
 
 
                 <!-- PRODUK 4 -->
-                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group">
+                <a href="https://wa.me/6281234567890?text={{ urlencode('Halo, saya tertarik dengan produk Router WiFi. Harga Rp350.000. Apakah produk ini masih tersedia?') }}"
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group cursor-pointer">
 
                     <div class="overflow-hidden">
                         <img
@@ -198,13 +214,18 @@
                         <p class="text-xl font-bold text-green-700 mt-4">
                             Rp350.000
                         </p>
-                    </div>
 
-                </div>
+                        <p class="text-sm font-semibold text-green-600 mt-3">
+                            Pesan Sekarang →
+                        </p>
+                    </div>
+                </a>
 
 
                 <!-- PRODUK 5 -->
-                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group">
+                <a href="https://wa.me/6281234567890?text={{ urlencode('Halo, saya tertarik dengan produk Laptop. Harga Rp6.500.000. Apakah produk ini masih tersedia?') }}"
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group cursor-pointer">
 
                     <div class="overflow-hidden">
                         <img
@@ -226,13 +247,18 @@
                         <p class="text-xl font-bold text-green-700 mt-4">
                             Rp6.500.000
                         </p>
-                    </div>
 
-                </div>
+                        <p class="text-sm font-semibold text-green-600 mt-3">
+                            Pesan Sekarang →
+                        </p>
+                    </div>
+                </a>
 
 
                 <!-- PRODUK 6 -->
-                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group">
+                <a href="https://wa.me/6281234567890?text={{ urlencode('Halo, saya tertarik dengan produk Printer. Harga Rp1.750.000. Apakah produk ini masih tersedia?') }}"
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group cursor-pointer">
 
                     <div class="overflow-hidden">
                         <img
@@ -254,13 +280,18 @@
                         <p class="text-xl font-bold text-green-700 mt-4">
                             Rp1.750.000
                         </p>
-                    </div>
 
-                </div>
+                        <p class="text-sm font-semibold text-green-600 mt-3">
+                            Pesan Sekarang →
+                        </p>
+                    </div>
+                </a>
 
 
                 <!-- PRODUK 7 -->
-                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group">
+                <a href="https://wa.me/6281234567890?text={{ urlencode('Halo, saya tertarik dengan produk Network Switch. Harga Rp650.000. Apakah produk ini masih tersedia?') }}"
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group cursor-pointer">
 
                     <div class="overflow-hidden">
                         <img
@@ -282,13 +313,18 @@
                         <p class="text-xl font-bold text-green-700 mt-4">
                             Rp650.000
                         </p>
-                    </div>
 
-                </div>
+                        <p class="text-sm font-semibold text-green-600 mt-3">
+                            Pesan Sekarang →
+                        </p>
+                    </div>
+                </a>
 
 
                 <!-- PRODUK 8 -->
-                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group">
+                <a href="https://wa.me/6281234567890?text={{ urlencode('Halo, saya tertarik dengan produk Monitor LED. Harga Rp1.250.000. Apakah produk ini masih tersedia?') }}"
+                   target="_blank" rel="noopener noreferrer"
+                   class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 group cursor-pointer">
 
                     <div class="overflow-hidden">
                         <img
@@ -310,18 +346,17 @@
                         <p class="text-xl font-bold text-green-700 mt-4">
                             Rp1.250.000
                         </p>
+
+                        <p class="text-sm font-semibold text-green-600 mt-3">
+                            Pesan Sekarang →
+                        </p>
                     </div>
-
-                </div>
-
+                </a>
 
             </div>
         </div>
 
     </section>
-
-
-
 
 </body>
 </html>
