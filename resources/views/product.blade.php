@@ -27,7 +27,6 @@
 
 <body class="bg-gray-50">
 
-    <!-- NAVBAR -->
     <nav class="sticky top-0 z-50 w-full bg-white shadow-sm">
         <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-5 md:px-16">
 
@@ -47,11 +46,11 @@
                     About
                 </a>
 
-                <a href="#product" class="text-blue-500 font-semibold">
+                <a href="{{ route('product') }}"  class="text-blue-500 font-semibold">
                     Product
                 </a>
 
-                <a href="#contact" class="hover:text-blue-500 transition">
+                <a href="{{ route('contact') }}"  class="hover:text-blue-500 transition">
                     Contact
                 </a>
             </div>
@@ -64,7 +63,6 @@
 
         </div>
     </nav>
-
 
     <!-- PRODUCT SECTION -->
     <section id="product" class="py-16 px-6 bg-gray-50">

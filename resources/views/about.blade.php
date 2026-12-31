@@ -41,26 +41,29 @@
     <!-- HERO SECTION -->
     <section class="hero relative min-h-screen max-h-20% w-full overflow-hidden">
 
-     <nav class="absolute top-0 z-20 flex w-full items-center justify-between px-6 py-6 md:px-16">
+        <nav class="sticky top-0 z-50 w-full bg-white shadow-sm">
+            <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-5 md:px-16">
 
-        <a href="{{ route('home') }}"
-           class="text-xl font-extrabold tracking-wider text-white">
-            KAIRAVPARAMA<span class="text-blue-400">.</span>
-        </a>
+                <a href="{{ route('home') }}"
+                    class="text-xl font-extrabold tracking-wider text-black">
+                    KAIRAVPARAMA<span class="text-blue-400">.</span>
+                </a>
 
-        <div class="hidden items-center gap-8 text-sm font-medium text-white md:flex">
-            <a href="{{ route('home') }}" class="hover:text-blue-400">Home</a>
-            <a href="{{ route('about') }}" class="hover:text-blue-400">About</a>
-            <a href="{{route('product')}}" class="hover:text-blue-400">Product</a>
-            <a href="#contact" class="hover:text-blue-400">Contact</a>
-        </div>
+                <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-700">
+                    <a href="{{ route('home') }}" class="hover:text-blue-500 transition">Home</a>
+                    <a href="{{ route('about') }}" class="hover:text-blue-500 transition">About</a>
+                    <a href="{{ route('product') }}" class="hover:text-blue-500 transition">Product</a>
+                    <a href="{{ route('contact') }}" class="text-blue-500 font-semibold">Contact</a>
+                </div>
 
-        <a href="#event"
-           class="rounded-full border border-white/50 px-6 py-3 text-xs font-bold text-white hover:bg-white hover:text-black">
-            REGISTER NOW
-        </a>
+                <a href="{{ route('product') }}"
+                    class="rounded-full bg-blue-500 px-6 py-3 text-xs font-bold text-white hover:bg-blue-600 transition">
+                    OUR PRODUCTS
+                </a>
 
+            </div>
         </nav>
+
         <!-- Gradient Overlay -->
         <div class="gradient-overlay absolute inset-0"></div>
 
